@@ -8,7 +8,8 @@ const callback = (mutationList, observer) => {
         mutation.addedNodes.forEach((node)=>{
             if (node.nodeName!="SPAN") {return;}
             const blobmoji = node.className
-                fetch(`./media/blobmoji/${blobmoji}.svg`)
+                console.log(`./${blobmoji}.svg`)
+                fetch(`./${blobmoji}.svg`)
                 .then((response) => response.text())
                 .then((svg) => {
                     node.outerHTML = svg;
