@@ -5,20 +5,26 @@
         <style>
             :root {
                 font-size: 20px;
-                --face: yellow;
-                --left-eye: black;
-                --right-eye: black;
-                --mouth: orange;
+                --face: #FCC21B;
+                --eye-left: #2F2F2F;
+                --eye-right: #2F2F2F;
+                --mouth: #ED6C30;
                 --blush: hotpink;
             }
             svg {
                 width: 1.2em;
+                vertical-align: text-bottom;
                 cursor: pointer;
             }
         </style>
-        <script src="blobmoji-parser.js"></script>
     </head>
     <body>
         <span class="blush"></span>
+        <span class="freak"></span>
+        <textarea id="ya"></textarea>
+        <div id="yea">
+            :blush: :freak:
+        </div>
     </body>
+    <script src="blobmoji-parser.js" type="module"></script>
 </html>
